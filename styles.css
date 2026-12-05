@@ -13,3 +13,49 @@
 @media(max-width:760px){html{scroll-padding-top:72px}.site-header{height:72px}.header-inner{width:calc(100% - 38px)}.brand-mark{width:34px;height:34px}.brand-copy strong{font-size:10px}.brand-copy small{font-size:7px}.header-cta{display:none}.menu-toggle{display:flex;flex-direction:column;gap:6px;border:0;background:transparent;padding:10px;cursor:pointer}.menu-toggle span{width:22px;height:1px;background:var(--ink);transition:transform .2s}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(3.5px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}.primary-nav{position:absolute;display:none;top:71px;left:0;right:0;background:var(--paper);padding:14px 24px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.primary-nav.is-open{display:flex}.primary-nav a{padding:14px 0;border-bottom:1px solid #e8e7e1;font-size:13px}.page-shell{width:calc(100% - 44px)}.section-pad{padding:77px 22px}.hero{height:690px;min-height:610px}.hero-image{object-position:53% center}.hero-shade{background:linear-gradient(90deg,rgba(10,31,31,.77),rgba(10,31,31,.25)),linear-gradient(0deg,rgba(10,31,31,.48),transparent 56%)}.hero-content{padding-top:144px}.hero h1{font-size:clamp(51px,13vw,76px)}.hero-lede{font-size:13px;max-width:380px;margin:19px 0 27px}.hero-actions{align-items:flex-start;flex-direction:column;gap:19px}.hero-note{top:auto;bottom:65px;font-size:9px}.hero-caption{left:22px;bottom:26px;font-size:8px}.hero-index{right:22px;bottom:26px}.intro{display:block}.intro-label{padding:0 0 22px}.intro h2,.section-heading h2{font-size:clamp(36px,9vw,48px)}.intro-bottom{display:block;margin-top:22px}.intro-bottom p{font-size:13px}.intro-bottom .underlined-link{margin-top:21px}.section-heading{display:block;margin-bottom:32px}.section-aside{margin-top:17px}.values-grid{grid-template-columns:1fr}.value-card,.value-card+.value-card{min-height:auto;padding:23px 0 26px;border-left:0;border-bottom:1px solid #d4d6cd}.value-card:last-child{border-bottom:0}.value-number{position:absolute;right:0;top:26px}.icon-frame{margin-bottom:15px}.listings-heading .underlined-link{margin-top:23px}.listing-grid{grid-template-columns:1fr;gap:16px}.listing-image-wrap{height:255px}.listing-copy h3{min-height:unset}.investment-section{grid-template-columns:1fr}.investment-image-wrap{min-height:320px}.image-label{left:22px;bottom:20px}.investment-copy{padding:67px 23px 63px}.investment-copy h2{font-size:clamp(38px,9vw,48px)}.testimonials-section .section-heading{margin-bottom:31px}.testimonial-grid{grid-template-columns:1fr;gap:14px}.testimonial-featured{transform:none}.testimonial-card{min-height:210px;padding:22px}.testimonial-card blockquote{font-size:18px}.contact-section{padding:72px 22px}.contact-shell{grid-template-columns:1fr;gap:35px}.contact-copy h2{font-size:clamp(40px,10vw,53px)}.contact-copy>p:not(.eyebrow){font-size:12px}.contact-form{padding:26px 22px 22px}.form-heading{font-size:22px}.footer-main{width:calc(100% - 44px);grid-template-columns:1fr 1fr;gap:35px 18px;padding-top:48px;padding-bottom:36px}.footer-brand-col{grid-column:1/-1}.footer-hours{grid-column:auto}.footer-bottom{width:calc(100% - 44px);flex-wrap:wrap;justify-content:flex-start;gap:10px 20px;line-height:1.6}.footer-disclaimer{width:calc(100% - 44px)}.floating-whatsapp{width:50px;height:50px;right:15px;bottom:15px}}
 @media(max-width:390px){.brand-copy small{letter-spacing:.11em}.brand{gap:7px}.hero h1{font-size:49px}.footer-main{grid-template-columns:1fr}.footer-brand-col,.footer-hours{grid-column:auto}.listing-meta{gap:8px}.listing-meta span+span{padding-left:8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Identidade da logo Edmar Pimentel Jr. */
+:root{--brand-navy:#021531;--brand-gold:#d7ad61}
+.site-header{background:#021531;border-bottom:1px solid rgba(215,173,97,.38)}
+.brand{height:100%;min-width:0;gap:0}
+.brand-logo{display:block;width:250px;height:64px;object-fit:cover;object-position:center 50%;flex:none}
+.primary-nav a{color:rgba(255,255,255,.79)}
+.primary-nav a:hover{color:#edcf94}
+.header-cta{border:0;border-radius:2px;color:#142b37;background:linear-gradient(110deg,#f0d79b 0%,#c8a467 48%,#e7c782 100%);background-size:160% 100%;background-position:0 50%;box-shadow:0 7px 22px rgba(0,0,0,.18);font-weight:600;transition:transform .28s ease,background-position .45s ease,box-shadow .28s ease}
+.header-cta span{color:#3c3527}
+.site-footer{background:var(--brand-navy)}
+.button,.header-cta,.footer-whatsapp{position:relative;isolation:isolate;overflow:hidden}
+.button{border-radius:2px;background:linear-gradient(112deg,#f0d89f 0%,#c8a468 52%,#e4c37e 100%);background-size:160% 100%;background-position:0 50%;color:#142c33;box-shadow:0 9px 24px rgba(153,119,61,.2);transition:transform .28s ease,background-position .45s ease,box-shadow .28s ease,color .28s ease}
+.button-light,.button-light:hover{background-image:linear-gradient(112deg,#f0d89f 0%,#c8a468 52%,#e4c37e 100%);color:#142c33}
+.button-outline-light{border:1px solid transparent;color:#142c33}
+.button-submit{border:0;color:#142c33}
+.button-light span,.button-submit span,.button-outline-light span{color:#263b3b}
+.button::before,.header-cta::before,.footer-whatsapp::before{content:"";position:absolute;z-index:0;top:-20%;bottom:-20%;left:-90%;width:58%;background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.42) 48%,transparent 100%);transform:skewX(-18deg);transition:left .68s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.button:hover,.header-cta:hover,.footer-whatsapp:hover{transform:translateY(-3px);background-position:100% 50%;box-shadow:0 14px 30px rgba(153,119,61,.3);color:#10282e}
+.button:hover::before,.header-cta:hover::before,.footer-whatsapp:hover::before{left:145%}
+.button:active,.header-cta:active,.footer-whatsapp:active{transform:translateY(-1px)}
+.button span,.header-cta span,.footer-whatsapp span{position:relative;z-index:1;transition:transform .25s ease}
+.button:hover span,.header-cta:hover span,.footer-whatsapp:hover span{transform:translateX(3px)}
+.header-cta:hover{border-color:transparent;color:#10282e}
+.footer-whatsapp{padding:11px 13px!important;border:0!important;border-radius:2px;background:linear-gradient(112deg,#f0d89f 0%,#c8a468 52%,#e4c37e 100%);background-size:160% 100%;background-position:0 50%;color:#142c33!important;box-shadow:0 7px 20px rgba(0,0,0,.16);transition:transform .28s ease,background-position .45s ease,box-shadow .28s ease}
+.hero-text-link span{display:inline-block;transition:transform .25s ease}
+.hero-text-link:hover span{transform:translate(3px,-2px)}
+.underlined-link{transition:color .2s ease,border-color .2s ease}
+.underlined-link:hover{color:#8b6a37}
+button:focus-visible,a:focus-visible{outline:2px solid #e6c581;outline-offset:4px}
+@media(max-width:760px){
+  .brand-logo{width:min(210px,calc(100vw - 112px));height:56px}
+  .menu-toggle span{background:#e4c37e}
+  .primary-nav{background:var(--brand-navy);border-bottom-color:rgba(215,173,97,.38)}
+  .primary-nav a{color:rgba(255,255,255,.86);border-bottom-color:rgba(255,255,255,.13)}
+  .primary-nav a:hover{color:#edcf94}
+}
+@media(max-width:390px){.brand-logo{width:min(190px,calc(100vw - 104px));height:52px}}
+@media(prefers-reduced-motion:reduce){
+  .button,.header-cta,.footer-whatsapp,.hero-text-link span{transition:none!important}
+  .button:hover,.header-cta:hover,.footer-whatsapp:hover{transform:none!important}
+  .button::before,.header-cta::before,.footer-whatsapp::before{display:none!important}
+}
+.button-ghost{border:1px solid rgba(232,207,154,.7);background-image:linear-gradient(115deg,rgba(13,39,43,.76),rgba(255,255,255,.13));color:#fff;box-shadow:0 7px 22px rgba(0,0,0,.12)}
+.button-ghost:hover{background-image:linear-gradient(115deg,rgba(13,39,43,.88),rgba(255,255,255,.22));color:#fff;border-color:#f0d89f;box-shadow:0 12px 26px rgba(0,0,0,.2)}
+.button-ghost span{color:#e5c780}
