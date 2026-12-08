@@ -1,0 +1,80 @@
+/* Formulário CRM */
+.form-location-row {
+  display: grid;
+  grid-template-columns: 1fr 0.58fr;
+  gap: 12px;
+}
+
+.form-location-row > div {
+  min-width: 0;
+}
+
+.form-subheading {
+  margin: 23px 0 2px;
+  padding-top: 17px;
+  border-top: 1px solid #dedfd7;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+}
+
+.contact-form label span[aria-hidden="true"] {
+  color: #a47d3c;
+}
+
+.contact-form select {
+  min-height: 40px;
+}
+
+.honeypot {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.form-status {
+  min-height: 0;
+  margin: 0;
+  color: #94533f;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.form-status:not(:empty) {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #f5ece7;
+}
+
+.form-status.is-success {
+  color: #245d48;
+  background: #e9f1e9;
+}
+
+.button-submit:disabled {
+  opacity: 0.72;
+  cursor: wait;
+  transform: none;
+}
+
+.button-submit.is-loading span {
+  animation: crm-arrow 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes crm-arrow {
+  to {
+    transform: translate(3px, -3px);
+  }
+}
+
+@media (max-width: 760px) {
+  .form-location-row {
+    grid-template-columns: 1fr 0.58fr;
+  }
+}

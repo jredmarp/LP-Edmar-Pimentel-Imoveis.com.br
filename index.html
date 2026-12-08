@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/crm-form.css" />
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -113,18 +114,26 @@
           <div class="contact-copy">
             <p class="eyebrow eyebrow-light">O PRÓXIMO PASSO COMEÇA AQUI</p>
             <h2>Vamos encontrar<br /><em>o lugar certo para você.</em></h2>
-            <p>Conte um pouco sobre o que procura. A sua mensagem será preparada para você enviar diretamente pelo WhatsApp.</p>
+            <p>Compartilhe seus dados e preferências. Vamos entender o seu momento e entrar em contato com opções alinhadas ao que você procura.</p>
             <div class="contact-direct"><span class="contact-icon" aria-hidden="true">↗</span><div><small>Prefere falar agora?</small><a href="https://wa.me/5547991575758?text=Ol%C3%A1%20Edmar%2C%20gostaria%20de%20conversar%20sobre%20im%C3%B3veis%20no%20litoral%20catarinense." target="_blank" rel="noreferrer">WhatsApp · (47) 99157-5758</a></div></div>
             <a class="contact-email" href="mailto:edmar@edmarpimentelimoveis.com.br">edmar@edmarpimentelimoveis.com.br</a>
           </div>
           <form class="contact-form" id="contact-form">
-            <p class="form-heading">Conte o que você procura</p>
-            <label for="name">Seu nome</label><input id="name" name="name" autocomplete="name" placeholder="Como podemos chamar você?" required />
-            <label for="email">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required />
-            <label for="interest">O que você tem em mente?</label><select id="interest" name="interest" required><option value="" disabled selected>Selecione uma opção</option><option>Comprar para morar</option><option>Investir no litoral</option><option>Imóvel para temporada</option><option>Vender ou anunciar um imóvel</option><option>Quero conversar sobre possibilidades</option></select>
-            <label for="message">Uma observação <span>(opcional)</span></label><textarea id="message" name="message" rows="3" placeholder="Região, tipo de imóvel ou qualquer detalhe importante"></textarea>
-            <button class="button button-submit" type="submit">Continuar pelo WhatsApp <span aria-hidden="true">↗</span></button>
-            <p class="form-note">Ao continuar, o WhatsApp será aberto com a sua mensagem. Nada é enviado ou armazenado por este site.</p>
+            <p class="form-heading">Fale sobre o seu próximo imóvel</p>
+            <label for="name">Nome completo <span aria-hidden="true">*</span></label><input id="name" name="name" autocomplete="name" placeholder="Seu nome e sobrenome" required maxlength="160" />
+            <label for="email">E-mail <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com" required maxlength="254" />
+            <label for="phone">Telefone / WhatsApp <span aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required maxlength="40" />
+            <div class="form-location-row"><div><label for="city">Cidade onde reside <span aria-hidden="true">*</span></label><input id="city" name="city" autocomplete="address-level2" placeholder="Sua cidade" required maxlength="100" /></div><div><label for="state">Estado <span aria-hidden="true">*</span></label><select id="state" name="state" autocomplete="address-level1" required><option value="" disabled selected>UF</option><option value="AC">AC</option><option value="AL">AL</option><option value="AP">AP</option><option value="AM">AM</option><option value="BA">BA</option><option value="CE">CE</option><option value="DF">DF</option><option value="ES">ES</option><option value="GO">GO</option><option value="MA">MA</option><option value="MT">MT</option><option value="MS">MS</option><option value="MG">MG</option><option value="PA">PA</option><option value="PB">PB</option><option value="PR">PR</option><option value="PE">PE</option><option value="PI">PI</option><option value="RJ">RJ</option><option value="RN">RN</option><option value="RS">RS</option><option value="RO">RO</option><option value="RR">RR</option><option value="SC">SC</option><option value="SP">SP</option><option value="SE">SE</option><option value="TO">TO</option><option value="EX">Resido no exterior</option></select></div></div>
+            <p class="form-subheading">Para entender melhor o que você procura</p>
+            <label for="interest">Qual é o seu objetivo? <span aria-hidden="true">*</span></label><select id="interest" name="interest" required><option value="" disabled selected>Selecione uma opção</option><option>Comprar para morar</option><option>Investir no litoral</option><option>Imóvel para temporada</option><option>Vender ou anunciar um imóvel</option><option>Quero conversar sobre possibilidades</option></select>
+            <label for="region">Qual região interessa? <span aria-hidden="true">*</span></label><select id="region" name="region" required><option value="" disabled selected>Selecione uma região</option><option>Itapema</option><option>Porto Belo</option><option>Bombinhas</option><option>Outra região do litoral catarinense</option><option>Ainda estou avaliando</option></select>
+            <label for="timeline">Quando pretende avançar? <span>(opcional)</span></label><select id="timeline" name="timeline"><option value="" selected>Ainda não defini</option><option>O quanto antes</option><option>Nos próximos 3 meses</option><option>De 3 a 6 meses</option><option>Mais adiante</option></select>
+            <label for="budget">Faixa de investimento <span>(opcional)</span></label><input id="budget" name="budget" placeholder="Ex.: até R$ 1 milhão" maxlength="120" />
+            <label for="message">Observações <span>(opcional)</span></label><textarea id="message" name="message" rows="2" maxlength="1500" placeholder="Algum detalhe importante sobre a sua busca?"></textarea>
+            <div class="honeypot" aria-hidden="true"><label for="website">Não preencher</label><input id="website" name="website" tabindex="-1" autocomplete="off" /></div>
+            <button class="button button-submit" type="submit">Enviar meu interesse <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">Seus dados serão enviados à Edmar Pimentel Imóveis para retorno sobre a sua solicitação.</p>
           </form>
         </div>
       </section>

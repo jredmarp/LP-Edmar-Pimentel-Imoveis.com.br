@@ -83,17 +83,32 @@ if (menuButton && primaryNav) {
 
 const contactForm = document.querySelector('#contact-form');
 if (contactForm) {
-  contactForm.addEventListener('submit', (event) => {
+  const status = document.querySelector('#form-status');
+  contactForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     if (!contactForm.reportValidity()) return;
     const data = new FormData(contactForm);
-    const message = [
-      `Olá Edmar! Meu nome é ${data.get('name')}.`,
-      `Meu e-mail: ${data.get('email')}.`,
-      `Tenho interesse em: ${data.get('interest')}.`,
-      data.get('message') ? `Mais detalhes: ${data.get('message')}` : ''
-    ].filter(Boolean).join('\n');
-    window.open(`https://wa.me/5547991575758?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    const button = contactForm.querySelector('[type="submit"]');
+    button.disabled = true;
+    button.classList.add('is-loading');
+    status.textContent = 'Enviando suas informações com segurança…';
+    try {
+      const response = await fetch('/api/leads', {
+        method: 'POST', headers: {'Content-Type':'application/json'},
+        body: JSON.stringify(Object.fromEntries(data.entries()))
+      });
+      const result = await response.json();
+      if (!response.ok || !result.ok) throw new Error(result.error || 'Falha ao enviar.');
+      contactForm.reset();
+      status.textContent = 'Obrigado! Recebemos seu contato e entraremos em contato em breve.';
+      status.classList.add('is-success');
+    } catch (error) {
+      status.textContent = error.message || 'Não foi possível enviar. Tente novamente ou fale conosco pelo WhatsApp.';
+      status.classList.remove('is-success');
+    } finally {
+      button.disabled = false;
+      button.classList.remove('is-loading');
+    }
   });
 }
 
